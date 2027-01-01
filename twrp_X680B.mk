@@ -12,10 +12,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 $(call inherit-product, vendor/twrp/config/common.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_DEVICE := X680
-PRODUCT_NAME := twrp_X680
+PRODUCT_DEVICE := X680B
+PRODUCT_NAME := twrp_X680B
 PRODUCT_BRAND := Infinix
-PRODUCT_MODEL := Infinix X680
+PRODUCT_MODEL := Infinix X680B
 PRODUCT_MANUFACTURER := INFINIX MOBILITY LIMITED
 
 PRODUCT_SHIPPING_API_LEVEL := 29

@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/infinix/X680
+DEVICE_PATH := device/infinix/X680B
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -21,10 +21,10 @@ TARGET_BOARD_SUFFIX := _64
 TARGET_USES_64_BIT_BINDER := true
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := Infinix-X680
+TARGET_OTA_ASSERT_DEVICE := Infinix-X680B
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := CY-X680-H6116-D
+TARGET_BOOTLOADER_BOARD_NAME := X680B-H6215EF-Q
 TARGET_NO_BOOTLOADER := true
 
 # Kernel

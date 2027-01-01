@@ -96,9 +96,6 @@ BUILD_BROKEN_DUP_SYSPROP := True
 BOARD_HAS_NO_SELECT_BUTTON := true
 TARGET_RECOVERY_FSTAB =: $(DEVICE_PATH)/recovery/root/system/etc/recovery.fstab
 
-# Properties
-TARGET_SYSTEM_PROP =: $(DEVICE_PATH)/system.prop
-
 # TWRP Configuration
 TW_THEME := portrait_hdpi
 TW_EXTRA_LANGUAGES := true
